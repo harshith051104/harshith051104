@@ -1,12 +1,12 @@
 <div id="header" align="center">
   <h1>
     Hi there, I'm Sri Harshith Gunne
-    <a href="https://www.linkedin.com/in/sri-harshith-gunne-1717501ba/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
   </h1>
   <div id="badges" align="center">
     <a href="mailto:sriharshith0511@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
     </a>
+     <a href="https://www.linkedin.com/in/sri-harshith-gunne-1717501ba/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
   </div>
 </div>
 
@@ -40,23 +40,12 @@ Here are some of the tools and technologies I work with:
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </div>
 
 ---
 
-### ✨ My Key Projects
-
-Here are a few projects I'm particularly proud of. You can find more on my repositories page!
-
-| Project Name                                                                                   | Description                                                                                                                                      | Tech Used                                                        |
-| ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------- |
-| **[Job Recommendation System](https://github.com/harshith051104/Job-Recommendation-System)**    | An AI-powered engine that matches candidates to job roles with high accuracy, using NLP to understand resumes and job descriptions.            | `Google Gemma`, `NLP`, `Python`, `Streamlit`                     |
-| **[CHRPSYAI-Art-Generator](https://github.com/harshith051104/CHRPSYAI-Art-Generator)**            | A web app that generates unique AI artworks from user prompts, powered by a Stable Diffusion model.                                              | `Hugging Face`, `Stable Diffusion 1.0`, `Python`                 |
-| **[Crew-AI-Agents](https://github.com/harshith051104/Crew-AI-Agents)**                           | A customizable multi-agent system designed to automate complex tasks like research, analysis, and reporting, deployed via a REST API.         | `CrewAI`, `LangChain`, `FastAPI`                                 |
-| **[Automated Attendance System](https://github.com/harshith051104/AI-based-Automated-Attendance-System)** | A real-time facial recognition system for attendance tracking, achieving 95% accuracy with live video feeds.                                 | `MTCNN`, `FaceNet`, `PyTorch`, `OpenCV`                          |
-
----
 
 ### 📊 My GitHub Stats
 
