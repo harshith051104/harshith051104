@@ -18,7 +18,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a final-year Data Science and AI undergraduate with a passion for building intelligent, scalable systems that solve real-world problems. My core focus is on **Deep Learning**, **Generative AI**, and creating end-to-end AI solutions. I thrive on architecting multi-agent workflows, developing robust computer vision systems, and deploying scalable APIs.
+I recently completed my B.Tech in Data Science and AI undergraduate with a passion for building intelligent, scalable systems that solve real-world problems. My core focus is on **Deep Learning**, **Generative AI**, and creating end-to-end AI solutions. I thrive on architecting multi-agent workflows, developing robust computer vision systems, and deploying scalable APIs.
 
 - 🚀 Currently a **Generative AI Intern** at Eficens Software Services, where I design and orchestrate multi-agent systems with CrewAI.
 - 🧠 Deeply interested in Retrieval-Augmented Generation (RAG), LLM optimization, and building practical AI-powered applications.
